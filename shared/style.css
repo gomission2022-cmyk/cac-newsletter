@@ -136,7 +136,7 @@
   .pray-box li::before{content:"·"; position:absolute; left:0; top:-2px; color:var(--sage); font-size:18px; font-weight:700;}
 
   .card.fam-navy{--fc:var(--navy);} .card.fam-rust{--fc:var(--rust);}
-  .card.fam-coral{--fc:var(--coral);} .card.fam-gold{--fc:var(--gold);}
+  .card.fam-sage{--fc:var(--sage);} .card.fam-coral{--fc:var(--coral);} .card.fam-gold{--fc:var(--gold);}
 
   /* ---------- Fund CTA ---------- */
   .cta{background:linear-gradient(135deg, var(--rust), #5e2c1e); color:#f3e6da; border-radius:10px; padding:40px 32px 46px; margin:12px 0 0; text-align:center;}
