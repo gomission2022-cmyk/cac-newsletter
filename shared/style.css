@@ -187,3 +187,10 @@
   .issue-nav a:hover{background:rgba(205,162,61,.15);}
   .issue-nav .mid{flex:1; text-align:center;}
   .issue-nav .ghost{visibility:hidden;}
+
+  /* ---------- 相册：由内容档自动生成的照片（竖图/超宽图自动加模糊底）---------- */
+  .pg-slide-wrap{overflow:hidden;}
+  .pg-slide-wrap .bg{display:none;}
+  .pg-slide-wrap .fg{display:block; width:100%; height:100%; object-fit:cover;}
+  .pg-slide-wrap.pg-slide-portrait .bg{display:block; position:absolute; inset:0; width:100%; height:100%; object-fit:cover; filter:blur(18px) brightness(0.75); transform:scale(1.15);}
+  .pg-slide-wrap.pg-slide-portrait .fg{position:relative; object-fit:contain;}

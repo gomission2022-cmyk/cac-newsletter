@@ -1,3 +1,5 @@
+/* 页面动画、相册、期数导航。由 shared/render.js 在页面排好后调用 initPage()。 */
+function initPage(){
 const bar = document.getElementById('progress');
   function updateProgress(){
     const h = document.documentElement;
@@ -95,3 +97,7 @@ const bar = document.getElementById('progress');
     note.innerHTML = `您正在阅读往期内容（ISSUE ${cur}）。<a href="../${latest.n}/">阅读最新一期 ISSUE ${latest.n} →</a>`;
   }
 })();
+
+}
+window.initPage = initPage;
+if(!document.getElementById('app')) initPage();
